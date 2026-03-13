@@ -11,6 +11,7 @@ const timeEl = document.getElementById("time");
 const startPauseBtn = document.getElementById("startPause");
 const lapBtn = document.getElementById("lap");
 const lapsEl = document.getElementById("laps");
+const resetBtn = document.getElementById("reset");
 
 const avgLapEl = document.getElementById("avgLap");
 const lapCountEl = document.getElementById("lapCount");
@@ -181,6 +182,43 @@ function pause() {
   startPauseBtn.textContent = "Start";
   render();
   saveState();
+}
+function resetAll() {
+  // stop timer
+  if (timerId) clearInterval(timerId);
+  timerId = null;
+  startAt = null;
+  elapsed = 0;
+
+  // reset stats/tours
+  lastLapMs = 0;
+  lapCount = 0;
+  lapSumMs = 0;
+  lapTimes = [];
+
+  // reset UI texte
+  lapCountEl.textContent = "0";
+  avgLapEl.textContent = "--:--";
+  lph10El.textContent = "--";
+  proj24El.textContent = "--";
+  aheadBehindEl.textContent = "--";
+
+  // reset timeline
+  lapsEl.innerHTML = "";
+
+  // reset chrono + boutons
+  timeEl.textContent = "00:00:00.000";
+  startPauseBtn.textContent = "Start";
+  lapBtn.disabled = true;
+
+  // reset objectifs (on garde targetTours tel quel)
+  updateProjections();
+  updateTargetPlan();
+  updateChart();
+  updateGapChart();
+
+  // clear saved state
+  localStorage.removeItem(STORAGE_KEY);
 }
 
 function lapClass(lapMs) {
@@ -451,6 +489,11 @@ lapBtn.addEventListener("click", addLap);
 eventFallBtn.addEventListener("click", () => addMarker("fall"));
 eventCrashBtn.addEventListener("click", () => addMarker("crash"));
 eventFlatBtn.addEventListener("click", () => addMarker("flat"));
+
+resetBtn.addEventListener("click", () => {
+  const ok = confirm("Redémarrer le chrono ? (tout sera remis à zéro)");
+  if (ok) resetAll();
+});
 
 /* --- Objectif total interactions --- */
 function setTargetTours(n) {
