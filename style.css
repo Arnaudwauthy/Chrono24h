@@ -462,3 +462,92 @@ canvas{
 }
 
 .shifts tr:last-child td{ border-bottom: 0; }
+/* Nav en haut */
+.topNav{
+  display:flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.navLink{
+  font-size: 12px;
+  font-weight: 900;
+  text-decoration: none;
+  color: rgba(234,240,255,.75);
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.04);
+}
+.navLink:hover{ background: rgba(255,255,255,.08); }
+.navLink.active{
+  color: rgba(255,255,255,.95);
+  border-color: rgba(124,92,255,.55);
+  background: rgba(124,92,255,.18);
+}
+
+/* Layout Shift chef */
+.app--shift{
+  grid-template-columns: 1fr;
+}
+.grid2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+@media (max-width: 900px){
+  .grid2{ grid-template-columns: 1fr; }
+}
+
+/* Card interne */
+.innerCard{
+  padding: 16px;
+}
+
+/* Table shifts scrollable */
+.tableWrap{
+  max-height: 420px;
+  overflow: auto;
+  border-radius: 14px;
+}
+
+.shifts{
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  background: rgba(0,0,0,.10);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.shifts thead th{
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,.06);
+  backdrop-filter: blur(8px);
+  font-size: 12px;
+  color: rgba(234,240,255,.70);
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.shifts td{
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  vertical-align: top;
+}
+
+.shifts td:first-child{
+  width: 34px;
+  font-weight: 900;
+  color: rgba(234,240,255,.85);
+}
+
+.shifts tr:last-child td{ border-bottom: 0; }
+.app--chrono {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 20px;
+  align-items: start;
+}

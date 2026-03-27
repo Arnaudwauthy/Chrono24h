@@ -7,13 +7,17 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="app">
-    <!-- COL 1: Chrono + actions + timeline -->
+  <main class="app app--chrono">
     <section class="card mainCard">
       <header class="mainHeader">
         <div>
+          <div class="topNav">
+            <a class="navLink active" href="./index.html">Chrono</a>
+            <a class="navLink" href="./shift-chef.html">Shift Chef</a>
+          </div>
+
           <h1>Chrono 24h Vélo</h1>
-          <div class="sub">Stand chefs – suivi tours, incidents, objectifs</div>
+          
         </div>
         <div class="pill">Live</div>
       </header>
@@ -32,22 +36,17 @@
         <button id="eventFlat" class="btn ghost flat">Crevaison</button>
       </div>
 
-      <div class="sectionTitle">
-        <h2>Timeline</h2>
-        <span class="hint">Dernier en haut</span>
-      </div>
+      
 
       <ul id="laps" class="timeline"></ul>
     </section>
 
-    <!-- COL 2: Stats compactes -->
     <aside class="card sideCard">
       <header class="sideHeader">
         <h2>Stats</h2>
         <span class="hint">Résumé + graphs</span>
       </header>
 
-      <!-- KPI grid -->
       <div class="kpiGrid">
         <div class="kpi">
           <div class="kpiLabel">Tours</div>
@@ -82,7 +81,6 @@
         </div>
       </div>
 
-      <!-- Objectif total (compact) -->
       <div class="block">
         <div class="blockTitle">Objectif total</div>
 
@@ -107,7 +105,6 @@
         </div>
       </div>
 
-      <!-- Accordéon graphs -->
       <details class="accordion" open>
         <summary>Graphiques</summary>
         <div class="charts">
@@ -121,95 +118,6 @@
           </div>
         </div>
       </details>
-    </aside>
-
-    <!-- COL 3: Planning + Météo toujours visible -->
-    <aside class="stack">
-      <section class="card cardSmall">
-        <header class="sideHeader">
-          <h2>Créneaux animés</h2>
-          <span class="hint">Rappel stand</span>
-        </header>
-
-        <table class="schedule">
-          <thead>
-            <tr><th>Période</th><th>Heure</th><th>Réservé</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Début</td><td><strong>11:30 → 13:30</strong></td><td>Animés</td></tr>
-            <tr><td>Soir</td><td><strong>20:00 → 00:00</strong></td><td>Animés</td></tr>
-            <tr><td>Fin</td><td><strong>10:30 → 12:30</strong></td><td>Animés</td></tr>
-          </tbody>
-        </table>
-        <div class="note">Créneaux repris du règlement.</div>
-      </section>
-
-      <section class="card cardSmall shiftsCard">
-  <header class="sideHeader">
-    <h2>Shifts (listing)</h2>
-    <span class="hint">Répartition aléatoire</span>
-  </header>
-
-  <div class="tableWrap">
-    <table class="shifts">
-      <thead>
-        <tr>
-          <th>#</th>
-          <th>Heure</th>
-          <th>Personnes</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>1</td><td>28 avril 11h30–13h30</td><td>Fossa + Aguara</td></tr>
-        <tr><td>2</td><td>28 avril 13h30–15h30</td><td>Eyra + Chico</td></tr>
-        <tr><td>3</td><td>28 avril 15h30–17h30</td><td>Maguari + Duma</td></tr>
-        <tr><td>4</td><td>28 avril 17h30–19h30</td><td>Sloughi + Ashera</td></tr>
-        <tr><td>5</td><td>28 avril 19h30–21h30</td><td>Pangolin + Coati</td></tr>
-        <tr><td>6</td><td>28 avril 21h30–23h30</td><td>Carcajou + Ginger</td></tr>
-        <tr><td>7</td><td>28 avril 23h30–01h30</td><td>Kebero + Colfeo</td></tr>
-        <tr><td>8</td><td>29 avril 01h30–03h30</td><td>Aguara + Eyra</td></tr>
-        <tr><td>9</td><td>29 avril 03h30–05h30</td><td>Chico + Pangolin</td></tr>
-        <tr><td>10</td><td>29 avril 05h30–07h30</td><td>Duma + Carcajou</td></tr>
-        <tr><td>11</td><td>29 avril 07h30–09h30</td><td>Coati + Kebero</td></tr>
-        <tr><td>12</td><td>29 avril 09h30–11h30</td><td>Ashera + Fossa</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-      <section class="card cardSmall">
-        <header class="sideHeader">
-          <h2>Météo Bruxelles</h2>
-          <span class="hint">Live</span>
-        </header>
-
-        <div class="weather">
-          <div class="weatherTop">
-            <div>
-              <div class="city">Bruxelles</div>
-              <div id="weatherDesc" class="desc">Chargement…</div>
-            </div>
-            <div id="weatherTemp" class="temp">--°</div>
-          </div>
-
-          <div class="weatherGrid">
-            <div class="wBox">
-              <div class="wLabel">Pluie</div>
-              <div id="weatherRain" class="wValue">-- mm</div>
-            </div>
-            <div class="wBox">
-              <div class="wLabel">Vent</div>
-              <div id="weatherWind" class="wValue">-- km/h</div>
-            </div>
-            <div class="wBox span2">
-              <div class="wLabel">Mise à jour</div>
-              <div id="weatherUpdated" class="wValue">--:--</div>
-            </div>
-          </div>
-
-          <div id="weatherHint" class="weatherHint"></div>
-        </div>
-      </section>
     </aside>
   </main>
 

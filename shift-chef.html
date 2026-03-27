@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shift Chef – 24h Vélo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app app--shift">
+    <section class="card mainCard">
+      <header class="mainHeader">
+        <div>
+          <div class="topNav">
+            <a class="navLink" href="./index.html">Chrono</a>
+            <a class="navLink active" href="./shift-chef.html">Shift Chef</a>
+          </div>
+
+          <h1>Shift Chef</h1>
+          
+        </div>
+        <div class="pill">Stand</div>
+      </header>
+
+      <div class="grid2">
+        <!-- Créneaux animés -->
+        <section class="card innerCard">
+          <header class="sideHeader">
+            <h2>Créneaux animés</h2>
+            
+          </header>
+
+          <table class="schedule">
+            <thead>
+              <tr><th>Période</th><th>Heure</th><th>Réservé</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Début</td><td><strong>11:30 → 13:30</strong></td><td>Animés</td></tr>
+              <tr><td>Soir</td><td><strong>20:00 → 00:00</strong></td><td>Animés</td></tr>
+              <tr><td>Fin</td><td><strong>10:30 → 12:30</strong></td><td>Animés</td></tr>
+            </tbody>
+          </table>
+          
+        </section>
+
+        <!-- Météo -->
+        <section class="card innerCard">
+          <header class="sideHeader">
+            <h2>Météo Bruxelles</h2>
+            <span class="hint">Live</span>
+          </header>
+
+          <div class="weather">
+            <div class="weatherTop">
+              <div>
+                <div class="city">Bruxelles</div>
+                <div id="weatherDesc" class="desc">Chargement…</div>
+              </div>
+              <div id="weatherTemp" class="temp">--°</div>
+            </div>
+
+            <div class="weatherGrid">
+              <div class="wBox">
+                <div class="wLabel">Pluie</div>
+                <div id="weatherRain" class="wValue">-- mm</div>
+              </div>
+              <div class="wBox">
+                <div class="wLabel">Vent</div>
+                <div id="weatherWind" class="wValue">-- km/h</div>
+              </div>
+              <div class="wBox span2">
+                <div class="wLabel">Mise à jour</div>
+                <div id="weatherUpdated" class="wValue">--:--</div>
+              </div>
+            </div>
+
+            <div id="weatherHint" class="weatherHint"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Shifts listing -->
+      <section class="card innerCard" style="margin-top:14px;">
+        <header class="sideHeader">
+          <h2>Shifts (listing)</h2>
+          
+        </header>
+
+        <div class="tableWrap">
+          <table class="shifts">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Heure</th>
+                <th>Personnes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>28 avril 11h30–13h30</td><td>Fossa + Aguara</td></tr>
+              <tr><td>2</td><td>28 avril 13h30–15h30</td><td>Eyra + Chico</td></tr>
+              <tr><td>3</td><td>28 avril 15h30–17h30</td><td>Maguari + Duma</td></tr>
+              <tr><td>4</td><td>28 avril 17h30–19h30</td><td>Sloughi + Ashera</td></tr>
+              <tr><td>5</td><td>28 avril 19h30–21h30</td><td>Pangolin + Coati</td></tr>
+              <tr><td>6</td><td>28 avril 21h30–23h30</td><td>Carcajou + Ginger</td></tr>
+              <tr><td>7</td><td>28 avril 23h30–01h30</td><td>Kebero + Colfeo</td></tr>
+              <tr><td>8</td><td>29 avril 01h30–03h30</td><td>Aguara + Eyra</td></tr>
+              <tr><td>9</td><td>29 avril 03h30–05h30</td><td>Chico + Pangolin</td></tr>
+              <tr><td>10</td><td>29 avril 05h30–07h30</td><td>Duma + Carcajou</td></tr>
+              <tr><td>11</td><td>29 avril 07h30–09h30</td><td>Coati + Kebero</td></tr>
+              <tr><td>12</td><td>29 avril 09h30–11h30</td><td>Ashera + Fossa</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- Shifts listing -->
+<section class="card innerCard" style="margin-top:14px;">
+  <header class="sideHeader">
+    <h2>Shifts (listing)</h2>
+  </header>
+
+  <div class="tableWrap">
+    <table class="shifts">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Heure</th>
+          <th>Personnes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>28 avril 11h30–13h30</td><td>Fossa + Aguara</td></tr>
+        <tr><td>2</td><td>28 avril 13h30–15h30</td><td>Eyra + Chico</td></tr>
+        <tr><td>3</td><td>28 avril 15h30–17h30</td><td>Maguari + Duma</td></tr>
+        <tr><td>4</td><td>28 avril 17h30–19h30</td><td>Sloughi + Ashera</td></tr>
+        <tr><td>5</td><td>28 avril 19h30–21h30</td><td>Pangolin + Coati</td></tr>
+        <tr><td>6</td><td>28 avril 21h30–23h30</td><td>Carcajou + Ginger</td></tr>
+        <tr><td>7</td><td>28 avril 23h30–01h30</td><td>Kebero + Colfeo</td></tr>
+        <tr><td>8</td><td>29 avril 01h30–03h30</td><td>Aguara + Eyra</td></tr>
+        <tr><td>9</td><td>29 avril 03h30–05h30</td><td>Chico + Pangolin</td></tr>
+        <tr><td>10</td><td>29 avril 05h30–07h30</td><td>Duma + Carcajou</td></tr>
+        <tr><td>11</td><td>29 avril 07h30–09h30</td><td>Coati + Kebero</td></tr>
+        <tr><td>12</td><td>29 avril 09h30–11h30</td><td>Ashera + Fossa</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Shifts roulage chef -->
+<section class="card innerCard" style="margin-top:14px;">
+  <header class="sideHeader">
+    <h2>Shifts roulage chef</h2>
+    <span class="hint">00h00 → 08h00 • 6 personnes / heure</span>
+  </header>
+
+  <div class="tableWrap">
+    <table class="shifts">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Heure</th>
+          <th>Personnes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>29 avril 00h00–01h00</td>
+          <td>Kebero, Sloughi, Pangolin, Colfeo, Ledure, Raph</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>29 avril 01h00–02h00</td>
+          <td>Chico, Ginger, Ashera, Coati, Axoloth, Rulmont</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>29 avril 02h00–03h00</td>
+          <td>Aguara, Maguari, Eyra, Duma, Milan, Ongena</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>29 avril 03h00–04h00</td>
+          <td>Zach, Kebero, Sloughi, Pangolin, Colfeo, Ledure</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>29 avril 04h00–05h00</td>
+          <td>Chico, Ginger, Ashera, Coati, Axoloth, Rulmont</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>29 avril 05h00–06h00</td>
+          <td>Aguara, Maguari, Eyra, Duma, Milan, Ongena</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>29 avril 06h00–07h00</td>
+          <td>Raph, Zach, Kebero, Pangolin, Colfeo, Ledure</td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>29 avril 07h00–08h00</td>
+          <td>Chico, Ginger, Ashera, Coati, Axoloth, Rulmont</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+  </main>
+
+  <script src="shift-chef.js"></script>
+</body>
+</html>
